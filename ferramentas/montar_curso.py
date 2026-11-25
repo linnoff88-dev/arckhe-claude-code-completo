@@ -29,7 +29,7 @@ def sondar(arquivo):
         '-of', 'json', str(arquivo)]))
     duracao = float(dados.get('format', {}).get('duration', 0))
     if not math.isfinite(duracao) or duracao <= 0:
-        raise ErroCurso('duração ausente ou menor ou igual a zero')
+        raise ErroCurso('duraçêo ausente ou menor ou igual a zero')
     return duracao, dados['streams']
 
 
@@ -54,10 +54,10 @@ def carregar_entrada(caminho):
     for campo in ('titulo', 'descricao_topo', 'descricao_fim'):
         if campo == 'titulo' or campo in dados:
             if not isinstance(dados.get(campo), str) or (campo == 'titulo' and not dados[campo].strip()):
-                raise ErroCurso(f'Campo {campo} deve ser um texto não vazio.' if campo == 'titulo' else f'Campo {campo} deve ser texto.')
+                raise ErroCurso(f'Campo {campo} deve ser um texto nêo vazio.' if campo == 'titulo' else f'Campo {campo} deve ser texto.')
     capitulos = dados.get('capitulos')
     if not isinstance(capitulos, list) or not capitulos:
-        raise ErroCurso('Informe uma lista não vazia de capítulos.')
+        raise ErroCurso('Informe uma lista nêo vazia de capítulos.')
     for numero, capitulo in enumerate(capitulos, 1):
         try:
             if not isinstance(capitulo, dict):
@@ -75,7 +75,7 @@ def carregar_entrada(caminho):
                 raise ErroCurso(f'arquivo inexistente: {arquivo}')
             duracao, fluxos = sondar(arquivo)
             if not any(f['codec_type'] == 'video' and not f.get('disposition', {}).get('attached_pic') for f in fluxos):
-                raise ErroCurso('arquivo não tem vídeo')
+                raise ErroCurso('arquivo nêo tem vídeo')
             capitulo.update(arquivo=arquivo, duracao=duracao,
                             tem_audio=any(f['codec_type'] == 'audio' for f in fluxos))
         except (ErroCurso, ValueError) as erro:
@@ -174,7 +174,7 @@ def avisar(duracoes):
         print('Aviso: o YouTube pede pelo menos 3 capítulos.', file=sys.stderr)
     for numero, duracao in enumerate(duracoes, 1):
         if duracao < 10:
-            print(f'Aviso: capítulo {numero} tem menos de 10 s, contando o cartão (regra do YouTube).', file=sys.stderr)
+            print(f'Aviso: capítulo {numero} tem menos de 10 s, contando o cartêo (regra do YouTube).', file=sys.stderr)
 
 
 def montar(argumentos, dados, pasta):
@@ -208,7 +208,7 @@ def montar(argumentos, dados, pasta):
     executar(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '1', '-i', str(lista),
               '-c', 'copy', '-movflags', '+faststart', str(argumentos.saida)])
     if not argumentos.saida.is_file() or abs(sondar(argumentos.saida)[0] - sum(duracoes)) > 1:
-        raise ErroCurso('A duração do MP4 não confere com a soma dos segmentos (tolerância de 1 s).')
+        raise ErroCurso('A duraçêo do MP4 nêo confere com a soma dos segmentos (tolerância de 1 s).')
     return duracoes
 
 
@@ -216,7 +216,7 @@ def principal():
     analisador = argparse.ArgumentParser(description=__doc__)
     analisador.add_argument('entrada', type=Path, help='Arquivo JSON ou YAML do curso')
     analisador.add_argument('--saida', required=True, type=Path, help='MP4 de destino')
-    analisador.add_argument('--cartao-s', type=float, default=3, help='Duração de cada cartão em segundos')
+    analisador.add_argument('--cartao-s', type=float, default=3, help='Duraçêo de cada cartêo em segundos')
     analisador.add_argument('--largura', type=int, default=1920)
     analisador.add_argument('--altura', type=int, default=1080)
     analisador.add_argument('--fps', type=int, default=30)
@@ -227,15 +227,15 @@ def principal():
     try:
         for programa in ('ffmpeg', 'ffprobe'):
             if not shutil.which(programa):
-                raise ErroCurso(f'{programa} não encontrado. Instale o ffmpeg e coloque seus executáveis no PATH.')
+                raise ErroCurso(f'{programa} nêo encontrado. Instale o ffmpeg e coloque seus executáveis no PATH.')
         if not math.isfinite(argumentos.cartao_s) or argumentos.cartao_s <= 0 or argumentos.fps <= 0:
-            raise ErroCurso('A duração do cartão e o fps devem ser positivos.')
+            raise ErroCurso('A duraçêo do cartêo e o fps devem ser positivos.')
         if any(valor < 2 or valor % 2 for valor in (argumentos.largura, argumentos.altura)):
             raise ErroCurso('Largura e altura devem ser números pares positivos, de pelo menos 2 pixels.')
         dados = carregar_entrada(argumentos.entrada)
         argumentos.saida = argumentos.saida.expanduser().resolve()
         if argumentos.saida in [argumentos.entrada.resolve()] + [c['arquivo'] for c in dados['capitulos']]:
-            raise ErroCurso('A saída não pode substituir a entrada ou um vídeo original.')
+            raise ErroCurso('A saída nêo pode substituir a entrada ou um vídeo original.')
         argumentos.saida.parent.mkdir(parents=True, exist_ok=True)
         if argumentos.so_capitulos:
             print('ESTIMATIVA: tempos calculados pelos originais e cartões; nenhum MP4 será criado.')
@@ -248,7 +248,7 @@ def principal():
         if not argumentos.so_capitulos:
             caminhos.insert(0, argumentos.saida)
         total = int(sum(duracoes))
-        print(f'Duração total: {total // 60}:{total % 60:02d} | Capítulos: {len(duracoes)}')
+        print(f'Duraçêo total: {total // 60}:{total % 60:02d} | Capítulos: {len(duracoes)}')
         for caminho in caminhos:
             print(f'Gravado: {caminho}')
         return 0

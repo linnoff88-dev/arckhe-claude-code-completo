@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Cria 3 vídeos curtos de teste (barras coloridas + tom) para experimentar o montar_curso.py sem ter vídeos seus.
 
-Uso: python3 ferramentas/videos_de_teste.py [pasta]   (padrão: exemplos/videos)
+Uso: python3 ferramentas/videos_de_teste.py [pasta]   (padrêo: exemplos/videos)
 Gera aula1.mp4, aula2.mp4 e aula3.mp4, de 12 s cada, com ffmpeg local.
 """
 from pathlib import Path
@@ -13,7 +13,7 @@ import sys
 def principal():
     pasta = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent / 'exemplos' / 'videos')
     if not shutil.which('ffmpeg'):
-        print('Erro: ffmpeg não encontrado. Instale o ffmpeg e rode de novo.', file=sys.stderr)
+        print('Erro: ffmpeg nêo encontrado. Instale o ffmpeg e rode de novo.', file=sys.stderr)
         return 1
     pasta.mkdir(parents=True, exist_ok=True)
     for numero, (tamanho, tom) in enumerate((('1280x720', 440), ('1920x1080', 554), ('1280x720', 659)), 1):

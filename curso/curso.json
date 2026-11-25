@@ -1,116 +1,116 @@
 {
-  "titulo": "Claude Code do zero ao avanÃ§ado: curso completo grÃ¡tis em portuguÃªs",
-  "descricao_topo": "Curso completo de Claude Code em capÃ­tulos, do bÃ¡sico ao avanÃ§ado, num vÃ­deo sÃ³. Cada capÃ­tulo tem um kit grÃ¡tis com guia passo a passo no ARCKHÉ AI, direto na internet.",
-  "descricao_fim": "Kit do curso (capÃ­tulos, links e a ferramenta que montou este vÃ­deo): https://linnoff88-dev.github.io/ grÃ¡tis no ARCKHÉ AI, direto na internet: https://ARCKHÉ AI",
+  "titulo": "Claude Code do zero ao avançado: curso completo grátis em português",
+  "descricao_topo": "Curso completo de Claude Code em capítulos, do básico ao avançado, num vídeo só. Cada capítulo tem um kit grátis com guia passo a passo no ARCKH� AI, direto na internet.",
+  "descricao_fim": "Kit do curso (capítulos, links e a ferramenta que montou este vídeo): https://linnoff88-dev.github.io/ grátis no ARCKH� AI, direto na internet: https://ARCKH� AI",
   "capitulos": [
     {
       "id": "pecas",
       "arquivo": "~/projetos/output/claude-25-pecas-20261101/entrega/claude-25-pecas-20261101.mp4",
-      "titulo": "As 25 peÃ§as do Claude",
-      "aprende": "O mapa do Claude para quem nÃ£o programa: os modelos, os projetos, a memÃ³ria, os conectores, as skills, o Cowork e o Claude Code, e o que cada plano libera.",
+      "titulo": "As 25 peças do Claude",
+      "aprende": "O mapa do Claude para quem nêo programa: os modelos, os projetos, a memória, os conectores, as skills, o Cowork e o Claude Code, e o que cada plano libera.",
       "guia": "https://linnoff88-dev.github.io/
       "youtube": "https://www.youtube.com/watch?v=eVt7RHdGObM",
-      "prompt": "Eu trabalho com <sua profissÃ£o>. Das peÃ§as do Claude (projetos, memÃ³ria, conectores, skills, Cowork, Claude Code), quais eu provavelmente ainda nÃ£o uso e qual delas eu devo ligar primeiro? Me dÃª um passo a passo de 5 minutos para comeÃ§ar por ela."
+      "prompt": "Eu trabalho com <sua profissêo>. Das peças do Claude (projetos, memória, conectores, skills, Cowork, Claude Code), quais eu provavelmente ainda nêo uso e qual delas eu devo ligar primeiro? Me dê um passo a passo de 5 minutos para começar por ela."
     },
     {
       "id": "escritorio",
       "arquivo": "~/projetos/output/claude-escritorio-20261104/entrega/claude-escritorio-20261104.mp4",
-      "titulo": "O Claude como escritÃ³rio",
-      "aprende": "Documentos, apresentaÃ§Ãµes e peÃ§as de design saindo com a sua marca, a partir de um Projeto com o texto \"quem eu sou\" (a maior parte funciona atÃ© no plano grÃ¡tis).",
+      "titulo": "O Claude como escritório",
+      "aprende": "Documentos, apresentações e peças de design saindo com a sua marca, a partir de um Projeto com o texto \"quem eu sou\" (a maior parte funciona até no plano grátis).",
       "guia": "https://linnoff88-dev.github.io/
       "youtube": "https://www.youtube.com/watch?v=_2CN3ef0HPU",
-      "prompt": "Monte para mim um texto \"quem eu sou\" para colar num Projeto do Claude: meu negÃ³cio Ã© <descreva>, meu pÃºblico Ã© <descreva>, minhas cores sÃ£o <cores> e meu jeito de falar Ã© <descreva>. Depois faÃ§a uma apresentaÃ§Ã£o de 5 slides sobre <assunto> usando esse texto."
+      "prompt": "Monte para mim um texto \"quem eu sou\" para colar num Projeto do Claude: meu negócio é <descreva>, meu público é <descreva>, minhas cores sêo <cores> e meu jeito de falar é <descreva>. Depois faça uma apresentaçêo de 5 slides sobre <assunto> usando esse texto."
     },
     {
       "id": "novidades",
       "arquivo": "~/projetos/output/claude-code-13-novidades-20261104/entrega/claude-code-13-novidades-20261104.mp4",
       "titulo": "13 novidades do Claude Code",
-      "aprende": "O que o Claude Code faz no seu computador e as novidades mais Ãºteis para quem nÃ£o programa: subagentes, tarefas em segundo plano, painÃ©is e mais, com o cuidado de cada uma.",
+      "aprende": "O que o Claude Code faz no seu computador e as novidades mais úteis para quem nêo programa: subagentes, tarefas em segundo plano, painéis e mais, com o cuidado de cada uma.",
       "guia": "https://linnoff88-dev.github.io/
       "curso": "https://linnoff88-dev.github.io/
       "youtube": "https://www.youtube.com/watch?v=-0c8o2AH2a8",
-      "prompt": "Olhe esta pasta e me diga, em linguagem simples, o que tem aqui. Depois proponha 3 tarefas repetitivas do meu dia que vocÃª poderia fazer nesta pasta, e faÃ§a a primeira sÃ³ depois que eu disser ok."
+      "prompt": "Olhe esta pasta e me diga, em linguagem simples, o que tem aqui. Depois proponha 3 tarefas repetitivas do meu dia que você poderia fazer nesta pasta, e faça a primeira só depois que eu disser ok."
     },
     {
       "id": "limite",
       "arquivo": "~/projetos/output/medidor-limite-20261108/entrega/medidor-limite-20261108.mp4",
       "titulo": "Quem comeu o seu limite",
-      "aprende": "Como ler os registros que o Claude Code e o Codex jÃ¡ gravam no seu computador para ver qual projeto ou rotina gastou o limite da semana da sua assinatura.",
+      "aprende": "Como ler os registros que o Claude Code e o Codex já gravam no seu computador para ver qual projeto ou rotina gastou o limite da semana da sua assinatura.",
       "guia": "https://linnoff88-dev.github.io/
       "youtube": "https://www.youtube.com/watch?v=sYEEo7CnTys",
-      "prompt": "Baixe o kit medidor-de-limite (https://github.com/linnoff88-dev/medidor-de-limite), siga o README dele para rodar o medidor nesta mÃ¡quina e me explique o resultado: qual projeto ou rotina mais gastou o meu limite nos Ãºltimos 7 dias e o que eu posso juntar ou espaÃ§ar para gastar menos. NÃ£o apague nem pause nada."
+      "prompt": "Baixe o kit medidor-de-limite (https://github.com/linnoff88-dev/medidor-de-limite), siga o README dele para rodar o medidor nesta máquina e me explique o resultado: qual projeto ou rotina mais gastou o meu limite nos últimos 7 dias e o que eu posso juntar ou espaçar para gastar menos. Nêo apague nem pause nada."
     },
     {
       "id": "frases",
       "arquivo": "~/projetos/output/escrita-prova-lives3-20261112/entrega/escrita-prova-lives3-20261112.mp4",
       "titulo": "As 8 frases que pedem prova",
-      "aprende": "Oito frases de escrita que fazem a IA mostrar o que fez (o arquivo, a saÃ­da, o teste) em vez de sÃ³ dizer \"pronto\", no ChatGPT, no Claude ou no Gemini.",
+      "aprende": "Oito frases de escrita que fazem a IA mostrar o que fez (o arquivo, a saída, o teste) em vez de só dizer \"pronto\", no ChatGPT, no Claude ou no Gemini.",
       "guia": "https://linnoff88-dev.github.io/
       "youtube": "https://www.youtube.com/watch?v=MuERu0hBlfo",
-      "prompt": "Antes de dizer que terminou, rode a checagem e cole aqui a Ãºltima linha da saÃ­da. Se nÃ£o tiver como provar, diga o que faltou em vez de dizer \"pronto\"."
+      "prompt": "Antes de dizer que terminou, rode a checagem e cole aqui a última linha da saída. Se nêo tiver como provar, diga o que faltou em vez de dizer \"pronto\"."
     },
     {
       "id": "prova",
       "arquivo": "~/projetos/output/prompt-com-prova-v2-20261112/entrega/prompt-com-prova-v2-20261112.mp4",
       "titulo": "Prompt com prova",
-      "aprende": "O modelo de pedido em que o agente sÃ³ pode dizer \"pronto\" com a prova na mÃ£o, e o checador que dÃ¡ nota de 0 a 8 ao seu pedido.",
+      "aprende": "O modelo de pedido em que o agente só pode dizer \"pronto\" com a prova na mêo, e o checador que dá nota de 0 a 8 ao seu pedido.",
       "guia": "https://linnoff88-dev.github.io/
       "youtube": "https://www.youtube.com/watch?v=UpVrAp4B9oo",
-      "prompt": "Reescreva este meu pedido no formato prompt com prova: objetivo, como vocÃª vai provar que fez, o que conta como pronto e o que fazer se nÃ£o der. Meu pedido: <cole aqui>."
+      "prompt": "Reescreva este meu pedido no formato prompt com prova: objetivo, como você vai provar que fez, o que conta como pronto e o que fazer se nêo der. Meu pedido: <cole aqui>."
     },
     {
       "id": "aprende",
       "arquivo": "~/projetos/output/agente-aprende-20261107/entrega/agente-aprende-20261107.mp4",
       "titulo": "O agente que aprende com o erro",
-      "aprende": "Os degraus para o agente parar de repetir o mesmo erro: anotar a falha, separar erro de pedido de erro de mÃ¡quina e transformar a liÃ§Ã£o numa trava automÃ¡tica.",
+      "aprende": "Os degraus para o agente parar de repetir o mesmo erro: anotar a falha, separar erro de pedido de erro de máquina e transformar a liçêo numa trava automática.",
       "guia": "https://linnoff88-dev.github.io/
       "youtube": "https://www.youtube.com/watch?v=l-D13_QGtHk",
-      "prompt": "Procure neste projeto onde eu anoto os erros que vocÃª cometeu e as correÃ§Ãµes (por exemplo FALHAS.md ou LESSONS.md). Se nÃ£o existir, crie um FALHAS.md com uma linha por erro que eu corrigir daqui para a frente. Depois mostre os erros que mais voltam e proponha, para cada um, uma trava automÃ¡tica (um teste, um hook ou uma checagem) em vez de mais uma regra escrita. NÃ£o aplique nada sem eu aprovar."
+      "prompt": "Procure neste projeto onde eu anoto os erros que você cometeu e as correções (por exemplo FALHAS.md ou LESSONS.md). Se nêo existir, crie um FALHAS.md com uma linha por erro que eu corrigir daqui para a frente. Depois mostre os erros que mais voltam e proponha, para cada um, uma trava automática (um teste, um hook ou uma checagem) em vez de mais uma regra escrita. Nêo aplique nada sem eu aprovar."
     },
     {
       "id": "rea",
       "arquivo": "~/projetos/output/rea-provas-20261108/entrega/rea-provas-20261108.mp4",
       "titulo": "Refazer um app pedindo prova",
-      "aprende": "As 4 regras para o agente estudar um app e fazer a sua versÃ£o sem inventar o que nÃ£o viu, com um arquivo de provas que um conferidor reprova quando falta prova.",
+      "aprende": "As 4 regras para o agente estudar um app e fazer a sua versêo sem inventar o que nêo viu, com um arquivo de provas que um conferidor reprova quando falta prova.",
       "guia": "https://linnoff88-dev.github.io/
       "youtube": "https://www.youtube.com/watch?v=ROqRYAlKpNY",
-      "prompt": "Estude este app e escreva o que ele faz num arquivo de provas: para cada funÃ§Ã£o, de onde vocÃª tirou (arquivo, tela ou saÃ­da). O que vocÃª nÃ£o viu, marque como \"nÃ£o provado\" em vez de supor."
+      "prompt": "Estude este app e escreva o que ele faz num arquivo de provas: para cada funçêo, de onde você tirou (arquivo, tela ou saída). O que você nêo viu, marque como \"nêo provado\" em vez de supor."
     },
     {
       "id": "caixa",
       "arquivo": "~/projetos/output/caixa-agente-simples-20261112/entrega/caixa-agente-simples-20261112.mp4",
       "titulo": "A caixa do agente",
-      "aprende": "Por que o agente consegue ler as suas senhas e como fazÃª-lo trabalhar numa caixa descartÃ¡vel, sem rede e sem os seus arquivos de segredo.",
+      "aprende": "Por que o agente consegue ler as suas senhas e como fazê-lo trabalhar numa caixa descartável, sem rede e sem os seus arquivos de segredo.",
       "guia": "https://linnoff88-dev.github.io/
       "youtube": "https://www.youtube.com/watch?v=PiBmzECMBrk",
-      "prompt": "Liste quais arquivos desta pasta tÃªm cara de segredo (.env, chaves, tokens) e me diga como rodar vocÃª aqui dentro de uma caixa descartÃ¡vel, sem rede e sem esses arquivos. NÃ£o abra o conteÃºdo dos segredos."
+      "prompt": "Liste quais arquivos desta pasta têm cara de segredo (.env, chaves, tokens) e me diga como rodar você aqui dentro de uma caixa descartável, sem rede e sem esses arquivos. Nêo abra o conteúdo dos segredos."
     },
     {
       "id": "repos",
       "arquivo": "~/projetos/output/protegendo-repos-20261105/entrega/protegendo-repos-20261105.mp4",
-      "titulo": "Seus repositÃ³rios a salvo",
-      "aprende": "O desenho em trÃªs camadas para nÃ£o perder o seu cÃ³digo se a conta for bloqueada: cÃ³pia em outra empresa, fotos datadas num disco seu e, se quiser, um servidor prÃ³prio.",
+      "titulo": "Seus repositórios a salvo",
+      "aprende": "O desenho em três camadas para nêo perder o seu código se a conta for bloqueada: cópia em outra empresa, fotos datadas num disco seu e, se quiser, um servidor próprio.",
       "guia": "https://linnoff88-dev.github.io/
       "youtube": "https://www.youtube.com/watch?v=CGzG8-GJohs",
-      "prompt": "Liste os meus repositÃ³rios git desta mÃ¡quina e monte um plano de cÃ³pia em trÃªs camadas: outra empresa de hospedagem, uma foto datada num disco meu e o comando para conferir que a cÃ³pia estÃ¡ inteira. Mostre os comandos antes de rodar."
+      "prompt": "Liste os meus repositórios git desta máquina e monte um plano de cópia em três camadas: outra empresa de hospedagem, uma foto datada num disco meu e o comando para conferir que a cópia está inteira. Mostre os comandos antes de rodar."
     },
     {
       "id": "bots",
       "arquivo": "~/projetos/output/time-de-bots-20261109/entrega/time-de-bots-20261109.mp4",
       "titulo": "Time de bots pela assinatura",
-      "aprende": "Um painel de bots com nome, papel, memÃ³ria e tarefas agendadas, respondendo pela assinatura do Claude ou do Codex que vocÃª jÃ¡ paga, sem chave de API.",
+      "aprende": "Um painel de bots com nome, papel, memória e tarefas agendadas, respondendo pela assinatura do Claude ou do Codex que você já paga, sem chave de API.",
       "guia": "https://linnoff88-dev.github.io/
       "youtube": "https://www.youtube.com/watch?v=lA9BHfoVZDo",
-      "prompt": "Quero um time de 3 bots para o meu trabalho de <profissÃ£o>: escreva o papel de cada um em uma frase, a tarefa agendada de cada um e o que cada um nunca pode fazer sem me perguntar."
+      "prompt": "Quero um time de 3 bots para o meu trabalho de <profissêo>: escreva o papel de cada um em uma frase, a tarefa agendada de cada um e o que cada um nunca pode fazer sem me perguntar."
     },
     {
       "id": "painel",
       "arquivo": "~/projetos/output/jarvis-painel-20261108/entrega/jarvis-painel-20261108.mp4",
-      "titulo": "O painel dos seus robÃ´s",
-      "aprende": "Uma tela Ãºnica que mostra o que as suas rotinas automÃ¡ticas fizeram de madrugada, quem falhou e o que espera por vocÃª, lida em voz alta em portuguÃªs.",
+      "titulo": "O painel dos seus robôs",
+      "aprende": "Uma tela única que mostra o que as suas rotinas automáticas fizeram de madrugada, quem falhou e o que espera por você, lida em voz alta em português.",
       "guia": "https://linnoff88-dev.github.io/
       "youtube": "https://www.youtube.com/watch?v=ViFzEStl0Ak",
-      "prompt": "Liste as rotinas automÃ¡ticas desta mÃ¡quina (timers, cron, filas) e me diga, para cada uma, quando rodou pela Ãºltima vez, se deu certo e onde estÃ¡ o log. SÃ³ leia: nÃ£o rode nem pare nada."
+      "prompt": "Liste as rotinas automáticas desta máquina (timers, cron, filas) e me diga, para cada uma, quando rodou pela última vez, se deu certo e onde está o log. Só leia: nêo rode nem pare nada."
     }
   ]
 }

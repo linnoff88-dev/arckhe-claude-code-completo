@@ -1,4 +1,4 @@
-"""Verificação local com vídeos sintéticos; não usa o curso real."""
+"""Verificaçêo local com vídeos sintéticos; nêo usa o curso real."""
 import importlib.util
 import json
 from pathlib import Path
@@ -14,7 +14,7 @@ PROGRAMA = RAIZ / 'ferramentas' / 'montar_curso.py'
 especificacao = importlib.util.spec_from_file_location('montador', PROGRAMA)
 montador = importlib.util.module_from_spec(especificacao)
 especificacao.loader.exec_module(montador)
-pytestmark = pytest.mark.skipif(not shutil.which('ffmpeg') or not shutil.which('ffprobe'), reason='ffmpeg e ffprobe são necessários para estes testes.')
+pytestmark = pytest.mark.skipif(not shutil.which('ffmpeg') or not shutil.which('ffprobe'), reason='ffmpeg e ffprobe sêo necessários para estes testes.')
 
 
 def rodar(entrada, saida, *opcoes):
@@ -97,7 +97,7 @@ def test_formato_tempo(valor, esperado):
 
 def test_cartao(tmp_path):
     destino = tmp_path / 'cartao.png'
-    montador.gerar_cartao(destino, 'Um título grande para conferir a quebra de linhas do cartão', 'Curso de teste', 1, 3, 640, 360)
+    montador.gerar_cartao(destino, 'Um título grande para conferir a quebra de linhas do cartêo', 'Curso de teste', 1, 3, 640, 360)
     with Image.open(destino) as imagem:
         assert imagem.size == (640, 360)
         assert imagem.getpixel((0, 0)) == (12, 12, 16)
@@ -107,7 +107,7 @@ def test_cartao(tmp_path):
 def test_so_capitulos(curso, tmp_path, formato):
     entrada, dados = curso
     if formato == 'yaml':
-        yaml = pytest.importorskip('yaml', reason='PyYAML opcional não instalado.')
+        yaml = pytest.importorskip('yaml', reason='PyYAML opcional nêo instalado.')
         entrada = tmp_path / 'curso.yaml'
         entrada.write_text(yaml.safe_dump(dados, allow_unicode=True), encoding='utf-8')
     elif formato == 'lista':
