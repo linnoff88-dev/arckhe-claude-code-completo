@@ -124,7 +124,7 @@ def quebrar_linhas(texto, desenho, letra, limite):
 
 
 def gerar_cartao(destino, titulo, titulo_curso, numero, total, largura, altura):
-    imagem = Image.new('RGB', (largura, altura), '#0c0c10')
+    imagem = Image.new('RGB', (largura, altura), '#0a0a14')
     desenho = ImageDraw.Draw(imagem)
     margem = int(largura * .1)
     tamanho = max(8, int(altura * .085))
