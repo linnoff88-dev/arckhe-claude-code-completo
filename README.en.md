@@ -71,5 +71,5 @@ The tests create only temporary synthetic videos. Without ffmpeg or ffprobe, the
 
 ## License
 
-Code under the MIT License, Copyright 2026 ARCKHê: see [LICENSE](LICENSE).
+Code under the MIT License, Copyright 2026 ARCKHÉ: see [LICENSE](LICENSE).
 The Sora font is under OFL: see [ferramentas/fontes/OFL.txt](ferramentas/fontes/OFL.txt).
