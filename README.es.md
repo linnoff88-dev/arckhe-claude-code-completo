@@ -2,7 +2,7 @@
 
 **�Y?��Y?� [Português](README.md) · �Y?��Y?� [English](README.en.md) · �Y?��Y?� [Español](README.es.md)**
 
-[![Claude Code completo: de cero a avanzado en un solo video](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-code-completo/
+[![Claude Code completo: de cero a avanzado en un solo video](https://linnoff88-dev.github.io/arckhe-claude-code-completo/guia/)](https://linnoff88-dev.github.io/arckhe-claude-code-completo/
 
 ## Qué es
 
